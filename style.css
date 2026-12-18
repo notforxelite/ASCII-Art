@@ -46,3 +46,37 @@ h1{
 #preview, #canvas{
 	display:none;
 }
+
+#save{
+	padding:0.7em 1.4em;
+	font-size:1em;
+	font-family:inherit;
+	color:white;
+	background:#1a73e8;
+	border:none;
+	border-radius:0.8em;
+	cursor:pointer;
+	margin:1em;
+	transition:all 0.2s;
+}
+
+#save:hover{
+	background:#4a93a0;
+}
+
+
+#save, #copy {
+	padding: 0.7em 1.4em;
+	font-size: 1em;
+	font-family: inherit;
+	color: white;
+	background: #1a73e8;
+	border: none;
+	border-radius: 0.8em;
+	cursor: pointer;
+	margin: 1em;
+	transition: all 0.2s;
+}
+#save:hover, #copy:hover {
+	background: #4a93f0;
+}
