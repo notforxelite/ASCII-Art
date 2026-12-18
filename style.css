@@ -1,2 +1,13 @@
-body{
+#preview{
+	max-width:100%;
+	max-height:20em;
+	display:block;
+	margin: 0 auto;
+}
+
+#output{
+	font-family:monospace;
+	font-size:0.5em;
+	line-height:1;
+	overflow-x:auto;
 }
