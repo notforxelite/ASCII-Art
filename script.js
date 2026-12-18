@@ -9,10 +9,11 @@ img.addEventListener("change", function(){
 const canvas = document.getElementById("canvas");
 const ctx = canvas.getContext("2d");
 const output = document.getElementById("output");
-const chars = "@%#*+=-:.";
+const ramp = "@$B8&WM#*oahkbdpwmZO0QLCJUYXzcvunxrjft/|()1{}[]?-_+~<>i!lI;:,^'. ";
+const chars = ramp.split("").reverse().join("");
 preview.onload = function(){
-	canvas.width = 100;
-	canvas.height = 100 * preview.naturalHeight / preview.naturalWidth;
+	canvas.width = 250;
+	canvas.height = 250 * preview.naturalHeight / preview.naturalWidth;
 	ctx.drawImage(preview, 0, 0, canvas.width, canvas.height);
 	const w = canvas.width;
 	const h = canvas.height;
